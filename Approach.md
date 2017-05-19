@@ -5,11 +5,10 @@
 
 ## Three Strategies
 **Probabilistic**
-- Bayesian Spam Filtering
+- Bayesian Spam Filtering [Learn More](https://en.wikipedia.org/wiki/Naive_Bayes_spam_filtering)
 
 **Semantic**
-- LSA
-- PLSA 
+- Latent Semantic Analysis / Probabilistic Latent Semantic Analysis [Learn More](https://en.wikipedia.org/wiki/Probabilistic_latent_semantic_analysis)
 
 **Supervised Learning**
-- Support Vector Machines (Support Vector Network)
+- Support Vector Machines (Support Vector Network) [Learn More] https://en.wikipedia.org/wiki/Support_vector_machine#Implementation)
