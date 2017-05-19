@@ -12,3 +12,5 @@
 
 **Supervised Learning**
 - Support Vector Machines (Support Vector Network) [Learn More](https://en.wikipedia.org/wiki/Support_vector_machine#Implementation)
+
+
