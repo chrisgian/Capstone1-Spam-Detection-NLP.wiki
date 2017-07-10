@@ -60,7 +60,15 @@ Preliminary Exploration:
 * Results of Exploration are located here:
 
 Approach:
-* Current Approach
+* The Current Approach outlined above where I use LSI and LDA to fit the model yields a prediction accuracy of
+- 97.7% for the unseen test data set
+- 98% for the training data set
+- 100% for an external self-generated data set
 * Additional Approaches
+Unsupervised:
+- Change feature selection where I remove or add features
+- Because the indicators of Spam / Ham are skewed (13% Spam Texts), I could use methods to reweight the classes. For example, randomly generating new texts from spam texts to create equal classes. 
+Supervised:
+- Using other fit models such as Random Forest, Extreme Gradient Boosting, and Support Vector Machines
 
 
