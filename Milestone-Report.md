@@ -1,6 +1,3 @@
-Proposal for Capstone 1, Chris Gian
-V1, 4/21/2017
-
 Problem: 
 For my first project, I want to focus on detecting whether an text message (SMS) is spam or not. 
 
