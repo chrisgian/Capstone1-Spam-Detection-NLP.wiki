@@ -5,15 +5,14 @@ For my first project, I want to focus on detecting whether an text message (SMS)
 The hypothetical client in this case is a firm that receives many text message based responses. This firm would find this research important as it holds high-volume of text message correspondences. Being able to identify, flag, spam can improve operational efficiency when it comes to serving their clientele. 
 
 ## Data Set Deep Dive:
-* Fields and Information:
+#### Fields and Information:
 The data set includes two columns outcome, which takes the form of "Ham" indicating that a text message is human-generated and "spam" indicating that it is a spam. The other column, "Content" includes the actual raw text message itself. 
 
-* Limitations / Questions
+#### Limitations / Questions
 - What is the optimal number of topics to generate during the unsupervised section of the modeling? What model best predicts the outcomes?
 - The data set is created from three sources: Grumbletext Web site, Department of Computer Science at the National University of Singapore, and Caroline Tag's PhD Thesis at the University of Birmingham, and SMS Spam Corpus v.0.1 Big -- are there differences that may affect my analysis in each of these datasets?
 - Is there a difference in stop words across datasets?
 
-* Cleaning / Wrangling Techniques
 ## Log of data wrangling steps:
 
 #### Prep
@@ -55,7 +54,7 @@ Here I acquire some sample text messages, transform, and predict their category 
     * Supervised learning by using LDA fit in sci kit learn.
 * Additional Data sets
 
-Preliminary Exploration:
+## Preliminary Exploration:
 * Stopwords Analysis : Hypothesis Testing three stopword lists show that there is a statistically significant difference in all three sets where the mean frequency of stop word occurrences show up in spam messages much more than non-spam messages. An explanation of this may be due to the nature of SMS text messages as it is a short-form communication medium rather than more formal one. 
 * Results of Exploration are located here:[SB Module 8.6: Exploring Data from Capstone](https://github.com/chrisgian/SB8-Statistical-Inference/blob/master/8.6%20-%20inference%20on%20capstone/8.6%20Apply%20inferential%20statistics%20to%20Capstone%20Project.ipynb)
 
