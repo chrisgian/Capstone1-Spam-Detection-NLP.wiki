@@ -59,18 +59,18 @@ Preliminary Exploration:
 * Stopwords Analysis : Hypothesis Testing three stopword lists show that there is a statistically significant difference in all three sets where the mean frequency of stop word occurrences show up in spam messages much more than non-spam messages. An explanation of this may be due to the nature of SMS text messages as it is a short-form communication medium rather than more formal one. 
 * Results of Exploration are located here:[SB Module 8.6: Exploring Data from Capstone](https://github.com/chrisgian/SB8-Statistical-Inference/blob/master/8.6%20-%20inference%20on%20capstone/8.6%20Apply%20inferential%20statistics%20to%20Capstone%20Project.ipynb)
 
-Approach:
+## Approach:
 * The Current Approach outlined above where I use LSI and LDA to fit the model yields a prediction accuracy of
 - 97.7% for the unseen test data set
 - 98% for the training data set
 - 100% for an external self-generated data set
 - Additional insights of creating confidence intervals for estimates: The goal of this is to see what range of values to expect if we draw additional samples from the population the data set was generated from. The results here show differences in accuracy, recall, and precision.  Where Recall shows the greatest measurement error.  
 
-* Additional Approaches
-Unsupervised:
+## Approach:
+### Unsupervised:
 - Change feature selection where I remove or add features
 - Because the indicators of Spam / Ham are skewed (13% Spam Texts), I could use methods to reweight the classes. For example, randomly generating new texts from spam texts to create equal classes. 
-Supervised:
+### Supervised:
 - Using other fit models such as Random Forest, Extreme Gradient Boosting, and Support Vector Machines
 
 
