@@ -66,11 +66,11 @@ Preliminary Exploration:
 - 100% for an external self-generated data set
 - Additional insights of creating confidence intervals for estimates: The goal of this is to see what range of values to expect if we draw additional samples from the population the data set was generated from. The results here show differences in accuracy, recall, and precision.  Where Recall shows the greatest measurement error.  
 
-## Approach:
-### Unsupervised:
+### Additional Approaches:
+#### Unsupervised:
 - Change feature selection where I remove or add features
 - Because the indicators of Spam / Ham are skewed (13% Spam Texts), I could use methods to reweight the classes. For example, randomly generating new texts from spam texts to create equal classes. 
-### Supervised:
+#### Supervised:
 - Using other fit models such as Random Forest, Extreme Gradient Boosting, and Support Vector Machines
 
 
