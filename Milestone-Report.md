@@ -6,6 +6,7 @@ The hypothetical client in this case is a firm that receives many text message b
 
 Data Set Deep Dive:
 -	Fields and Information
+  - 
 -	Limitations / Questions
 -	Cleaning / Wrangling Techniques
 -	Additional Data sets
