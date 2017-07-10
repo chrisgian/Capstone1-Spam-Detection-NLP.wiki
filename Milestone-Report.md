@@ -9,14 +9,55 @@ Data Set Deep Dive:
 The data set includes two columns outcome, which takes the form of "Ham" indicating that a text message is human-generated and "spam" indicating that it is a spam. The other column, "Content" includes the actual raw text message itself. 
 
 * Limitations / Questions
-What is the optimal number of topics to generate during the unsupervised section of the modeling? What model best predicts the outcomes?
+- What is the optimal number of topics to generate during the unsupervised section of the modeling? What model best predicts the outcomes?
+- The data set is created from three sources: Grumbletext Web site, Department of Computer Science at the National University of Singapore, and Caroline Tag's PhD Thesis at the University of Birmingham, and SMS Spam Corpus v.0.1 Big -- are there differences that may affect my analysis in each of these datasets?
+- Is there a difference in stop words across datasets?
 
 * Cleaning / Wrangling Techniques
+# Log of data wrangling steps:
+
+## Prep
+During this stage, I will perform feature selection. This means choosing what type of stop words, and making various business rules as to which symbols are included or excluded. When I head into the model optimization phase, I may come back and include or exclude certain business rules as I benchmark efficiency. 
+
+* Read Data in using read_table from pandas
+* Feature Selection
+    * acquire list of stopwords
+    * Tokenize using list comprehension, becomes a list of lists
+    * remove symbols using regular expression
+    * join list of symbols into one string for regular expression use
+    * Do frequency counts of words
+* Create dictionary using gensim's document to bag of words function
+    * test that in the bow that my stop words do not appear
+* Create corpus
+* Create the term frequency, inverse document frequency object
+* Create functions to tidy up each of the above steps.
+
+
+## Model
+During this phase, I utilize LSI to to detect the relationships within documents and words. I then use LDA to do prediction and fit my model. 
+* Perform latent semantic indexing using gensim
+* Create a dependent and independent variable objets
+    * create a "mask" which is an array of non-missing observations
+    * apply "mask" to dependent and indepdent arrays
+* use scikit-learn's Latent Dirichlet Allocation
+
+## Test
+Here I acquire some sample text messages, transform, and predict their category affiliation: ham or spam.
+* check prediction accuracy by setting test to outcome and dividing by total object length
+* Show additional measure of accuracy such as Recall and Precision 
+* create sample text messages in a new list object
+    * apply stop words
+    * lower strings
+    * split the document into individual words 
+    * create bag of words using previously defined dictionary
+    * create term frequency inverse document frequency
+    * create data frame and use lsi model to project query (an unsupervised dimension reduction technique)
+    * Supervised learning by using LDA fit in sci kit learn.
 * Additional Data sets
 
 Preliminary Exploration:
-* Stopwords Analysis : Hypothesis Tests
-* Results of Exploration
+* Stopwords Analysis : Hypothesis Testing three stopword lists show that there is a statistically significant difference in all three sets where the mean frequency of stop word occurrences show up in spam messages much more than non-spam messages. An explanation of this may be due to the nature of SMS text messages as it is a short-form communication medium rather than more formal one. 
+* Results of Exploration are located here:
 
 Approach:
 * Current Approach
