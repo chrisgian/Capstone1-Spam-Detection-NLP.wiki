@@ -1,10 +1,10 @@
-Problem: 
+## Problem: 
 For my first project, I want to focus on detecting whether an text message (SMS) is spam or not. 
 
-Client:
+## Client:
 The hypothetical client in this case is a firm that receives many text message based responses. This firm would find this research important as it holds high-volume of text message correspondences. Being able to identify, flag, spam can improve operational efficiency when it comes to serving their clientele. 
 
-Data Set Deep Dive:
+## Data Set Deep Dive:
 * Fields and Information:
 The data set includes two columns outcome, which takes the form of "Ham" indicating that a text message is human-generated and "spam" indicating that it is a spam. The other column, "Content" includes the actual raw text message itself. 
 
@@ -14,9 +14,9 @@ The data set includes two columns outcome, which takes the form of "Ham" indicat
 - Is there a difference in stop words across datasets?
 
 * Cleaning / Wrangling Techniques
-# Log of data wrangling steps:
+## Log of data wrangling steps:
 
-## Prep
+#### Prep
 During this stage, I will perform feature selection. This means choosing what type of stop words, and making various business rules as to which symbols are included or excluded. When I head into the model optimization phase, I may come back and include or exclude certain business rules as I benchmark efficiency. 
 
 * Read Data in using read_table from pandas
@@ -33,7 +33,7 @@ During this stage, I will perform feature selection. This means choosing what ty
 * Create functions to tidy up each of the above steps.
 
 
-## Model
+#### Model
 During this phase, I utilize LSI to to detect the relationships within documents and words. I then use LDA to do prediction and fit my model. 
 * Perform latent semantic indexing using gensim
 * Create a dependent and independent variable objets
@@ -41,7 +41,7 @@ During this phase, I utilize LSI to to detect the relationships within documents
     * apply "mask" to dependent and indepdent arrays
 * use scikit-learn's Latent Dirichlet Allocation
 
-## Test
+#### Test
 Here I acquire some sample text messages, transform, and predict their category affiliation: ham or spam.
 * check prediction accuracy by setting test to outcome and dividing by total object length
 * Show additional measure of accuracy such as Recall and Precision 
