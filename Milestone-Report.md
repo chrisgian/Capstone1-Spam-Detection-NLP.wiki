@@ -6,7 +6,11 @@ The hypothetical client in this case is a firm that receives many text message b
 
 Data Set Deep Dive:
 * Fields and Information:
+The data set includes two columns outcome, which takes the form of "Ham" indicating that a text message is human-generated and "spam" indicating that it is a spam. The other column, "Content" includes the actual raw text message itself. 
+
 * Limitations / Questions
+What is the optimal number of topics to generate during the unsupervised section of the modeling? What model best predicts the outcomes?
+
 * Cleaning / Wrangling Techniques
 * Additional Data sets
 
