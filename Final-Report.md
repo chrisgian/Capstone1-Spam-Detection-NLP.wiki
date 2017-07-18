@@ -55,6 +55,12 @@ Choosing the number of dimensions is another parameter for tuning. Below I run 2
 ### What's type of values can we expect to see in future text messages?
 To get a sense of this -- I use resampling of the test samples by drawing and replacing 100 text messages in 10,000 iterations. This creates a sampling distribution of each of the key performance metrics. This means, for a client they should expect to see the following values for precision, accuracy, and recall. 
 
+Accuracy:
+![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/ci_acc.PNG?raw=true)
+Recall:
+![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/ci_recall.PNG)
+Precision:
+![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/ci_precision.PNG)
 
 # Recommendations for further research
 Even though we have done some initial parameter tuning, there is much more that can be done. I list a few possible extensions below that may improve the model's performance. 
