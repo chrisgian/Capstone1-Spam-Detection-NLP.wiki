@@ -20,9 +20,39 @@ To do this, we transform the dimensions of many words and documents into an n-di
 - the number of topics to generate. 
 
 # Findings
-C
+
+The initial results look pretty effective. We can see that given the performance metrics:
+1. Accuracy: % of correctly predictd
+- (True Positive + True Negative)/(True Positive + True Negative + False Positive + False Negatives)
+2. Precision: % Predicted Spam Actually Spam	
+- (True Positive) / (True Positive + False Positive)
+3. Recall: What is the % of spam cases that the model actually caught?
+- (True Positive) / (True Positive + False Negative)
+
+Even though the model had high accuracy in detecting whether cases are human or spam (96.7%), what we really care about is the model's ability to detect spam. Therefore, I look at precision and recall. In the benchmark, 93% of "spam" detected was actually spam. The model only caught 83% of spam. 
+
+In order to improve, I look at tuning stop words and symbols. The parameters to tune focus on the following lists:
+
+### Tuning Stop word lists and Symbols
+Stop words:
+- Custom stopwords: for a of the and to in or
+- NLTK's stopwords: [More Detail Here](http://www.nltk.org/book/ch02.html)
+- No stop words removed
+
+Symbols:
+- All non-alpha numeric symbols
+- No Symbols removed
+
+The results, looking at accuracy, precision, and recall show that custom stopwords, without symbols performed the best. The performance gain is about .5%, 2%, and 1% respectively. 
+
+### Tuning the number of topics
+
+### What's type of values can we expect to see in future text messages?
+To get a sense of this -- I use resampling of the test samples by drawing and replacing 100 text messages in 10,000 iterations. This creates a sampling distribution of each of the key performance metrics. This means, for a client they should expect to see the following values for precision, accuracy, and recall. 
+
+
 # Recommendations for further research
-Summary
-## 1
-## 2
-## 3
+Even though we have done some initial parameter tuning, there is much more that can be done. I list a few possible extensions below that may improve the model's performance. 
+## 1. Padding the number of cases of "spam" vs "human" in the dataset. Because there's only about 18% spam-labeled data in the entire dataset, it might be helpful to create a set of synthetic records to penalize the model's false positives. 
+## 2. Variation in the sample isn't the only cause of estimates varying. To gain an understanding of the variance that occurs during training would provide a better idea of what values for accuracy, precision, and recall we can expect. 
+## 3. Because the dataset comes from multiple sources of text messages from all around the globe, it might be an interesting topic to look at how holding out text messages from certain geographies might perform on US-based text messages. For example, holding out text messages that originate from South East Asia. 
