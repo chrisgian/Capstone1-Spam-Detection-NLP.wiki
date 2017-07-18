@@ -53,6 +53,6 @@ To get a sense of this -- I use resampling of the test samples by drawing and re
 
 # Recommendations for further research
 Even though we have done some initial parameter tuning, there is much more that can be done. I list a few possible extensions below that may improve the model's performance. 
-## 1. Padding the number of cases of "spam" vs "human" in the dataset. Because there's only about 18% spam-labeled data in the entire dataset, it might be helpful to create a set of synthetic records to penalize the model's false positives. 
-## 2. Variation in the sample isn't the only cause of estimates varying. To gain an understanding of the variance that occurs during training would provide a better idea of what values for accuracy, precision, and recall we can expect. 
-## 3. Because the dataset comes from multiple sources of text messages from all around the globe, it might be an interesting topic to look at how holding out text messages from certain geographies might perform on US-based text messages. For example, holding out text messages that originate from South East Asia. 
+1. Padding the number of cases of "spam" vs "human" in the dataset. Because there's only about 18% spam-labeled data in the entire dataset, it might be helpful to create a set of synthetic records to penalize the model's false positives. 
+2. Variation in the sample isn't the only cause of estimates varying. To gain an understanding of the variance that occurs during training would provide a better idea of what values for accuracy, precision, and recall we can expect. 
+3. Because the dataset comes from multiple sources of text messages from all around the globe, it might be an interesting topic to look at how holding out text messages from certain geographies might perform on US-based text messages. For example, holding out text messages that originate from South East Asia. 
