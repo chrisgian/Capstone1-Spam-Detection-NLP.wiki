@@ -8,7 +8,6 @@ The problem is tackled in three phases:
 In the case of Polysemy, let's consider the term "sick" which can be used to convey an illness such as in the following sentence "Joseph left the office early because he felt sick". The term can also be used more colloquially to mean "good" or "intense" such as in this example "Surfing that wave was such a sick experience bro!". 
 In the case of synonomy, consider the word "sick" and "ill" both capture the same idea and can be used interchangeably, as in the example above: "Joseph left the office early because he felt ill". 
 Latent Semantic Indexing tackles this problem by operating under the assumption that words with similar meaning will be utilized in similar documents. Therefore, words like "sick" and "ill" which both mean unhealthy will exist in similar contexts. 
-
 To do this, we transform the dimensions of many words and documents into an n-dimension space. We call this the number of topics. As a baseline, I have chosen 300 topics. 
 
 2. Use Linear Discriminant Analysis after LSI labels to classify based on the 300 dimensions for each of our text messages. The goal is classify each as "spam" or "human".
