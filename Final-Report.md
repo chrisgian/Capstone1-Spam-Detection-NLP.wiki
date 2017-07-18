@@ -2,7 +2,7 @@
 For my first project, I want to focus on detecting whether an text message (SMS) is spam or not.
 This example would be important for a client interested in detecting spam in text messages, but is not limited to this example. Any instance in which there are many documents that have a binary outcome variable can utilize this strategy. In this case, the task is to detect whether a text message is "spam" or "human" generated. 
 
-This project's Jupyer Notebook is located [here](http://localhost:8890/notebooks/Desktop/git_code/Capstone1-Spam-Detection-NLP/sb_c1_nlp.ipynb#6.-Test-Model-on-Unseen-Data).
+This project's Jupyer Notebook is located [here](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/sb_c1_nlp.ipynb).
 
 # Approach
 The problem is tackled in three phases:
