@@ -31,6 +31,8 @@ The initial results look pretty effective. We can see that given the performance
 
 Even though the model had high accuracy in detecting whether cases are human or spam (96.7%), what we really care about is the model's ability to detect spam. Therefore, I look at precision and recall. In the benchmark, 93% of "spam" detected was actually spam. The model only caught 83% of spam. 
 
+![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/benchmark.PNG?raw=true)
+
 In order to improve, I look at tuning stop words and symbols. The parameters to tune focus on the following lists:
 
 ### Tuning Stop word lists and Symbols
@@ -42,7 +44,7 @@ Stop words:
 Symbols:
 - All non-alpha numeric symbols
 - No Symbols removed
-
+![](https://raw.githubusercontent.com/chrisgian/Capstone1-Spam-Detection-NLP/master/images/tune_symbols_stopwords.PNG)
 The results, looking at accuracy, precision, and recall show that custom stopwords, without symbols performed the best. The performance gain is about .5%, 2%, and 1% respectively. 
 
 ### Tuning the number of topics
