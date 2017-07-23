@@ -1,6 +1,15 @@
 # Problem
+
+New forms of communication spring up every day. The pace of technology has accelerated the growth of innovative new forms of communication. In recent years, we've seen the rise of new ways to meet new people and continue to connect with current and old friends. Even though the way we communicate has changed, one thing has stayed constant: Advertisers seek to harness these technologies to amplify their brand, product, or service. Strategically implemented, advertising strategies can be a boon communication and social media companies, yet left un-monitored, spammers can take root -- pushing users to look for alternative less spam-rittled. 
+
+These new communication platforms 
+
+
+
 For my first project, I want to focus on detecting whether an text message (SMS) is spam or not.
 This example would be important for a client interested in detecting spam in text messages, but is not limited to this example. Any instance in which there are many documents that have a binary outcome variable can utilize this strategy. In this case, the task is to detect whether a text message is "spam" or "human" generated. 
+
+
 
 This project's Jupyter Notebook is located [here](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/sb_c1_nlp.ipynb).
 
