@@ -30,7 +30,7 @@ To do this, we transform the dimensions of many words and documents into an n-di
 - the number of topics to generate. 
 
 # Findings
-
+### Benchmark Model
 Using the approach above, initial results are promising. But looking simply at accuracy is not enough. Consider the four scenarios that our model can detect:
 
 1. True Positive: Wocky Tocky user, "Chris111" receives spam and our model detects it as "spam".
@@ -61,15 +61,24 @@ Our initial results show that the model produces high accuracy in predicting cla
 ![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/benchmark.PNG?raw=true)
 
 
-### Improving on the benchmark model
-Stop words:
-- Custom stop words: for a of the and to in or
-- Stop words from the "Natural Language Toolkit" (NLTK): [More Detail Here](http://www.nltk.org/book/ch02.html)
-- No stop words removed
+### Improving Benchmark
+Improvement of this model focuses on two areas:
+A. Feature Selection
+B. K Dimension Reduction during unsupervised learning
+
+#### A. Feature Selection 
+In feature selection, we select attributes, variables, or subsets of variables. In the case of this project, the feature selection focuses on assigning importance to words and symbols that exist in the text messages. Take for instance this text message: "I really want a cat for my birthday :)" The features that we might want to assign no value to might be "a" and "for". In our optimization we consider the following stop words ( words to assign zero value to) and stop symbols. 
+
+Stop word cases:
+1. Custom stop words: for a of the and to in or
+2. Stop words from the "Natural Language Toolkit" (NLTK): [More Detail Here](http://www.nltk.org/book/ch02.html)
+3. No stop words removed
 
 Symbols:
-- All non-alpha numeric symbols
-- No Symbols removed
+1. All non-alpha numeric symbols
+2. No Symbols removed
+
+Given the above, the model is trained and a validation data set is run to compare against the benchmark. 
 
 ![](https://raw.githubusercontent.com/chrisgian/Capstone1-Spam-Detection-NLP/master/images/tune_symbols_stopwords.PNG)
 The results, looking at accuracy, precision, and recall show that custom stop words, without symbols performed the best. The performance gain is about .5%, 2%, and 1% respectively. 
