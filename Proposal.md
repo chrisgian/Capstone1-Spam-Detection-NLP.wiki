@@ -15,4 +15,9 @@ The data set contains 5,574 messages each tagged with a binary indicator for spa
 My approach will involve natural language processing strategies. First I will take a look at the corpus and identify features. These features may include length, punctuation, sentiment, and the existences of numeric or non-alpha characters. 
 
 ## Deliverable:
-Part 1 of the deliverable will be a report and code, whereas part two will be an interactive reporting tool that takes in inputs (an sms message) and provides an output, the certainty that the text message is spam or not. 
+This project's deliverables are as follows:
+
+Proposal: Notes on initial discovery
+Milestone Report: Initial findings
+Final Report: Technical report detailing approach and methodology
+Blog Post: Demonstrating efforts, in a transparent and accessible manner
