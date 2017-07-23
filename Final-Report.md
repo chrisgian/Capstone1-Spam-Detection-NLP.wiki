@@ -4,18 +4,13 @@ New forms of communication spring up every day. The pace of technology has accel
 To ensure a positive user experience, building a spam deterrence strategy makes sense for any company facing this issue. This project highlights an example of using natural language processing to produce a single-line of defense in deterring spam. The goal is to build a spam detector trained using a combination of popular machine learning and natural language processing techniques. 
 
 #### "The Client"
-For this project, the hypothetical client is Communiqué -- an instant messenger platform. In recent months, the number of users have expanded beyond college campuses and flow into the mainstream use. In expected fashion, advertisers have approached the company in building relationships, yet spammers have also taken hold. In anticipation of rolling out official advertisements, the company hopes to tackle the problem of spam by taking the first step of identifying whether a given message is "Spam" (Unwanted advertisement) and which might be "Ham" (User-generated and terms of service compliant). 
+For this project, the hypothetical client is "Wocky Tocky" a voice and instant messenger platform. In recent months, the number of users have expanded beyond college campuses and flow into the mainstream use. In expected fashion, advertisers have approached the company in building relationships, yet spammers have also taken hold has the share of spam text messages have increased. In anticipation of rolling out official advertisements, the company hopes to tackle the problem of spam by taking the first step of identifying whether a given message is "Spam" (Unwanted advertisement) and which might be "Ham" (User-generated and terms of service compliant). 
 
-In preparation for this project 
+## Data
+For this project, data from the "SMS Spam Collection Data Set" (compiled by Tiago Almeida of Federal University of Sao Carlos and  Jose Hidalgo of Optenet). For purposes of framing this capstone, we consider this data set as the one provided by the hypothetical client, "Wocky Tocky".
 
+The data set contains 5,574 messages each tagged with a binary indicator for spam. Of the total messages, 754 or 13.4% is spam. 
 
-
-These new communication platforms 
-
-
-
-For my first project, I want to focus on detecting whether an text message (SMS) is spam or not.
-This example would be important for a client interested in detecting spam in text messages, but is not limited to this example. Any instance in which there are many documents that have a binary outcome variable can utilize this strategy. In this case, the task is to detect whether a text message is "spam" or "human" generated. 
 
 
 
