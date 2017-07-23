@@ -78,7 +78,7 @@ Symbols:
 1. All non-alpha numeric symbols
 2. No Symbols removed
 
-Given the above, the model is trained and a validation data set is run to compare against the benchmark. 
+Given the above, the model is trained and a validation data set is run to compare against the benchmark using Custom Stop words and all symbols removed. 
 
 ![](https://raw.githubusercontent.com/chrisgian/Capstone1-Spam-Detection-NLP/master/images/tune_symbols_stopwords.PNG)
 The results, looking at accuracy, precision, and recall show that custom stop words, without symbols performed the best. The performance gain is about .5%, 2%, and 1% respectively. 
