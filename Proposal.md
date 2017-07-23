@@ -1,4 +1,4 @@
-## "The Client"
+## Client
 For this project, the hypothetical client is "Wocky Tocky" a voice and instant messenger platform. In recent months, the number of users have expanded beyond college campuses and flow into the mainstream use. In expected fashion, advertisers have approached the company in building relationships, yet spammers have also taken hold has the share of spam text messages have increased. 
 
 ## Problem:
