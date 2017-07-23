@@ -11,6 +11,7 @@ For this project, data from the "SMS Spam Collection Data Set" (compiled by Tiag
 
 The data set contains 5,574 messages each tagged with a binary indicator for spam. Of the total messages, 754 or 13.4% is spam. 
 
+To ensure quality, the data is separated into train (2994), validate (994), test (1569). 
 #### Deliverables
 
 The hypothetical client, "Wocky Tocky" wishes to show its members, investors, and advertisers -- that a quality user experience is one the key focus of its platform. In demonstrating its efforts in a transparent way, the firm plans on posting a blog post of their efforts in spam detection. 
