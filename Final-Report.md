@@ -43,6 +43,7 @@ The above four statements highlights that simply looking at accuracy, defined be
 - (True Positive + True Negative)/(True Positive + True Negative + False Positive + False Negatives)
 
 Therefore, two additional measures of performance are stated below:
+
 2. Precision: % of a particular class is actually that class
 - (True Positive) / (True Positive + False Positive)
 3. Recall: What is the % of the particular class that the model actually caught?
