@@ -91,9 +91,10 @@ To gain a sense of what performance across different K number of topics to reduc
 ![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/tuning_topics.PNG?raw=true)
 
 Gains seem to be very small at this point -- for example moving from 300 to 400 gives less than a .5% gain. Due to this and the variation that exists, I will continue to use 300 dimensions. 
-### Tuned Model on Test Data
-Given the information gained from the tuning stage, the final trained model will include: Custom stop words, no symbols, and 300 topics. The results below out perform the validation performance. 
 
+## Tuned Model on Test Data
+Given the information gained from the tuning stage, the final trained model will include: Custom stop words, no symbols, and 300 topics. The results below out perform the validation performance. 
+![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/final_test.PNG?raw=true)
 ### Supporting Analyses for Client
 Given the above information, the client may wonder, "what type of performance do we expect in future batches of messages?" This boils down to the idea of confidence intervals for our estimates. By re-sampling 100 text messages from the validation set of 10,000 messages -- 90% confidence intervals for each performance measure is created.
 
