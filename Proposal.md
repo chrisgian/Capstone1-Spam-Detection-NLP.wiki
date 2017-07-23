@@ -1,12 +1,14 @@
+## "The Client"
+For this project, the hypothetical client is "Wocky Tocky" a voice and instant messenger platform. In recent months, the number of users have expanded beyond college campuses and flow into the mainstream use. In expected fashion, advertisers have approached the company in building relationships, yet spammers have also taken hold has the share of spam text messages have increased. 
 
-## Problem: 
-For my first project, I want to focus on detecting whether an text message (SMS) is spam or not. 
-
-## Client:
-The hypothetical client in this case is a firm that receives many text message based responses. This firm would find this research important as it holds high-volume of text message correspondences. Being able to identify, flag, spam can improve operational efficiency when it comes to serving their clientele. 
+## Problem:
+In anticipation of rolling out official advertisements, the company hopes to tackle the problem of spam by taking the first step of identifying whether a given message is "Spam" (Unwanted advertisement) and which might be "Ham" (User-generated and terms of service compliant).
 
 ## Data:
-The data I will use will be from the UCI machine learning repository. It is a dataset containing 5574 records in two columns: Outcome, whether the text is human or spam, and Content, the actual body of the text message.
+For this project, data from the "SMS Spam Collection Data Set" (compiled by Tiago Almeida of Federal University of Sao Carlos and Jose Hidalgo of Optenet). For purposes of framing this capstone, we consider this data set as the one provided by the hypothetical client, "Wocky Tocky".
+
+The data set contains 5,574 messages each tagged with a binary indicator for spam. Of the total messages, 754 or 13.4% is spam.
+
 [Link to Data](https://archive.ics.uci.edu/ml/datasets/sms+spam+collection)
 
 ## Approach:
