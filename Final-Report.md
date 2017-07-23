@@ -91,6 +91,8 @@ To gain a sense of what performance across different K number of topics to reduc
 ![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/tuning_topics.PNG?raw=true)
 
 Gains seem to be very small at this point -- for example moving from 300 to 400 gives less than a .5% gain. Due to this and the variation that exists, I will continue to use 300 dimensions. 
+### Tuned Model on Test Data
+Given the information gained from the tuning stage, the final trained model will include: Custom stop words, no symbols, and 300 topics. The results below out perform the validation performance. 
 
 ### Supporting Analyses for Client
 Given the above information, the client may wonder, "what type of performance do we expect in future batches of messages?" This boils down to the idea of confidence intervals for our estimates. By re-sampling 100 text messages from the validation set of 10,000 messages -- 90% confidence intervals for each performance measure is created.
@@ -107,6 +109,16 @@ Given the above information, the client may wonder, "what type of performance do
 
 # Recommendations for further research
 Even though we have done some initial parameter tuning, there is much more that can be done. I list a few possible extensions below that may improve the model's performance. 
-1. Padding the number of cases of "spam" vs "human" in the data set. Because there's only about 18% spam-labeled data in the entire data set, it might be helpful to create a set of synthetic records to penalize the model's false positives. 
-2. Variation in the sample isn't the only cause of estimates varying. To gain an understanding of the variance that occurs during training would provide a better idea of what values for accuracy, precision, and recall we can expect. 
-3. Because the data set comes from multiple sources of text messages from all around the globe, it might be an interesting topic to look at how holding out text messages from certain geographies might perform on US-based text messages. For example, holding out text messages that originate from South East Asia. 
+
+1. Balancing Classes
+In the next iteration of this research, Wocky Tocky may want to look at a more data set where "spam" and "ham" have equal number of observations. 
+Alternatively, if the above is not feasible: Padding the number of cases of "spam" vs "human" in the data set. Because there's only about 13.4% spam-labeled data in the entire data set, it might be helpful to create a set of synthetic records to penalize the model's false positives. 
+
+2. Focus on False Negatives:
+It might be helpful for initial analyses to focus on spam detection -- but another important aspect to is ensuring that whatever spam filter implemented does not have a high rate of false negatives -- that is messages from friends that are tagged as spam and thus do not make it to the user. This type of result could damage the reliability of Wocky Tocky's messaging platform. Thus, looking for a spam filter strategy that relies on this method, and others should be a strategic priority.
+
+3. Training based on Geography:
+Because the data set is assembled from international sources, performance may arise when data and feature selection is split by geography. Consider the text messages that originate from Singaporean-English, British-English, and American-English. 
+
+## Conclusion
+Detecting spam using the approach covered in this report yields favorable performance metrics that can play an important role in building a robust spam-filter strategy. On its own, the method is not fool-proof and caution should be advised if this strategy is used as a single-line of defense against spam. A large area of concern is the tagging of messages as false-negatives that is real messages being misidentified as spam messages. 
