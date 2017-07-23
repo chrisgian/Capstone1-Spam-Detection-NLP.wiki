@@ -12,9 +12,6 @@ For this project, data from the "SMS Spam Collection Data Set" (compiled by Tiag
 
 The data set contains 5,574 messages each tagged with a binary indicator for spam. Of the total messages, 754 or 13.4% is spam. 
 
-
-
-
 This project's Jupyter Notebook is located [here](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/sb_c1_nlp.ipynb).
 
 # Approach
@@ -34,19 +31,34 @@ To do this, we transform the dimensions of many words and documents into an n-di
 
 # Findings
 
-The initial results look pretty effective. We can see that given the performance metrics:
-1. Accuracy: % of correctly predicted
+Using the approach above, initial results are promising. But looking simply at accuracy is not enough. Consider the four scenarios that our model can detect:
+
+1. True Positive: Wocky Tocky user, "Chris111" receives spam and our model detects it as "spam".
+2. True Negative: Chris111 receives a message from a friend and the model detects "ham".
+3. False Positive: Chris111 receives a message from his friend again, but this time the model detects "ham"
+4. False Negative: Chris111 receives a message from a spammer, but this time the model lets it through into his inbox
+
+The above four statements highlights that simply looking at accuracy, defined below may not be the most important. 
+1. Accuracy: % of correctly predicted classes
 - (True Positive + True Negative)/(True Positive + True Negative + False Positive + False Negatives)
-2. Precision: % Predicted Spam Actually Spam	
+
+Therefore, two additional measures of performance are stated below:
+2. Precision: % of a particular class is actually that class
 - (True Positive) / (True Positive + False Positive)
-3. Recall: What is the % of spam cases that the model actually caught?
+3. Recall: What is the % of the particular class that the model actually caught?
 - (True Positive) / (True Positive + False Negative)
 
-Even though the model had high accuracy in detecting whether cases are human or spam (96.7%), what we really care about is the model's ability to detect spam. Therefore, I look at precision and recall. In the benchmark, 93% of "spam" detected was actually spam. The model only caught 83% of spam. 
+For Wocky Tocky, the class in question is Spam. Though, in the future Wocky Tocky may also want to consider the precision and recall measures defined for the Ham class as well. The reasoning for this is that it may be worth some spam going into user inboxes if this means that there will be a very rare chance of human messages being filtered as this could be very annoying and result in loss of trust in its product. 
+
+In producing a benchmark, the model will consider:
+- Reduction of the document term matrix into a 300 dimensions
+- A custom stop words list (words we use that carry little meaning)
+- Removing all symbols that are non-alphanumeric
+
+Our initial results show that the model produces high accuracy in predicting class membership of Spam or Ham (96.7%). Focusing on the correct identification of spam, the model shows a benchmarks of 93% of "spam" detected was actually spam. But the model only caught 83% of total spam. 
 
 ![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/benchmark.PNG?raw=true)
 
-In order to improve, I look at tuning stop words and symbols. The parameters to tune focus on the following lists:
 
 ### Tuning Stop word lists and Symbols
 Stop words:
