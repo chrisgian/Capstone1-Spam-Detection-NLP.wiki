@@ -123,3 +123,6 @@ Because the data set is assembled from international sources, performance may ar
 
 ## Conclusion
 Detecting spam using the approach covered in this report yields favorable performance metrics that can play an important role in building a robust spam-filter strategy. On its own, the method is not fool-proof and caution should be advised if this strategy is used as a single-line of defense against spam. A large area of concern is the tagging of messages as false-negatives that is real messages being misidentified as spam messages. 
+
+## Accompanying Deliverable:
+In addition to this final report a blog post for a more general (+ Sci Fi Nerds) is located [here](https://medium.com/@chrishgian/spam-detection-a-la-blade-runner-6f9dcc17a3d8).
