@@ -61,7 +61,7 @@ Our initial results show that the model produces high accuracy in predicting cla
 ![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/benchmark.PNG?raw=true)
 
 
-### Tuning Stop word lists and Symbols
+### Improving on the benchmark model
 Stop words:
 - Custom stop words: for a of the and to in or
 - Stop words from the "Natural Language Toolkit" (NLTK): [More Detail Here](http://www.nltk.org/book/ch02.html)
