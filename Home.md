@@ -10,3 +10,13 @@ For this project, the hypothetical client is "Wocky Tocky" a voice and instant m
 For this project, data from the "SMS Spam Collection Data Set" (compiled by Tiago Almeida of Federal University of Sao Carlos and  Jose Hidalgo of Optenet). For purposes of framing this capstone, we consider this data set as the one provided by the hypothetical client, "Wocky Tocky".
 
 The data set contains 5,574 messages each tagged with a binary indicator for spam. Of the total messages, 754 or 13.4% is spam. 
+
+#### Deliverables
+
+The hypothetical client, "Wocky Tocky" wishes to show its members, investors, and advertisers -- that a quality user experience is one the key focus of its platform. In demonstrating its efforts in a transparent way, the firm plans on posting a blog post of their efforts in spam detection. 
+
+This project's deliverables are as follows:
+- Proposal: Notes on initial discovery
+- Milestone Report: Initial findings
+- Final Report: Technical report detailing approach and methodology 
+- Blog Post: Demonstrating efforts, in a transparent and accessible manner
