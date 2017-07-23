@@ -78,18 +78,22 @@ Symbols:
 1. All non-alpha numeric symbols
 2. No Symbols removed
 
-Given the above, the model is trained and a validation data set is run to compare against the benchmark using Custom Stop words and all symbols removed. 
+The results above suggest that the best feature selection strategy is "Custom Stop words, with all symbols removed". 
+
+#### B. Number of Dimensions
 
 ![](https://raw.githubusercontent.com/chrisgian/Capstone1-Spam-Detection-NLP/master/images/tune_symbols_stopwords.PNG)
 The results, looking at accuracy, precision, and recall show that custom stop words, without symbols performed the best. The performance gain is about .5%, 2%, and 1% respectively. 
 
 ### Tuning the number of topics
-Choosing the number of dimensions is another parameter for tuning. Below I run 250 to 500 topics to see what kind of gains can be made. Gains seem to be very small at this point -- for example moving from 300 to 400 gives less than a .5% gain. Due to this and the variation that exists, I will continue to use 300 dimensions. 
+To gain a sense of what performance across different K number of topics to reduce to, the model is retrained from k of 250 to 500. 
 
 ![](https://github.com/chrisgian/Capstone1-Spam-Detection-NLP/blob/master/images/tuning_topics.PNG?raw=true)
 
-### What's type of values can we expect to see in future text messages?
-To get a sense of this -- I use re-sampling of the test samples by drawing and replacing 100 text messages in 10,000 iterations. This creates a sampling distribution of each of the key performance metrics. This means, for a client they should expect to see the following values for precision, accuracy, and recall. 
+Gains seem to be very small at this point -- for example moving from 300 to 400 gives less than a .5% gain. Due to this and the variation that exists, I will continue to use 300 dimensions. 
+
+### Supporting Analyses for Client
+Given the above information, the client may wonder, "what type of performance do we expect in future batches of messages?" This boils down to the idea of confidence intervals for our estimates. By re-sampling 100 text messages from the validation set of 10,000 messages -- 90% confidence intervals for each performance measure is created.
 
 #### Accuracy:
 
