@@ -22,7 +22,7 @@ In the case of synonymy, consider the word "sick" and "ill" both capture the sam
 Latent Semantic Indexing tackles this problem by operating under the assumption that words with similar meaning will be utilized in similar documents. Therefore, words like "sick" and "ill" which both mean unhealthy will exist in similar contexts. 
 To do this, we transform the dimensions of many words and documents into an n-dimension space. We call this the number of topics. As a baseline, I have chosen 300 topics. 
 
-2. Use Linear Discriminant Analysis after LSI labels to classify based on the 300 dimensions for each of our text messages. The goal is classify each as "spam" or "human".
+2. This step is supervised. Use Linear Discriminant Analysis after LSI labels to classify based on the 300 dimensions for each of our text messages. The goal is classify each as "spam" or "human".
 
 3. Tune the parameters, which include the following:
 - stop words, a set of words to remove from each text message
